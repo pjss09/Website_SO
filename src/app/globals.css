@@ -1,26 +1,75 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f3f7fb; /* cold, light background */
+  --foreground: #0b1320; /* deep, vibrant heading color */
+  --muted: #6b7280; /* muted text */
+  --card-bg: #ffffff; /* cards remain white for contrast */
+  --surface: #f8fafc; /* subtle surfaces */
+  --accent: #e6eefb; /* very light accent */
+  --brand: #0b3d91; /* solid vibrant brand blue for headings */
+  --brand-strong: #082a66; /* darker brand for emphasis */
+  --brand-muted: #5b6b8a;
+  --brand-gold: #d4af37;
+  --brand-green: #059669;
+  --font-sans: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, 'Roboto Mono', 'Courier New', monospace;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #10131a;
+    --foreground: #f7f8fa;
+    --accent: #232a3b;
   }
 }
 
 body {
   background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 16.5px;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--brand);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+a:hover {
+  color: var(--brand-blue);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-sans);
+  font-weight: 800;
+  color: var(--brand);
+  letter-spacing: -0.01em;
+}
+
+h1 { font-size: 2.25rem; margin-bottom: 0.5rem; }
+h2 { font-size: 1.75rem; margin-bottom: 0.5rem; }
+h3 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+
+.subtle-fade { transition: opacity 240ms ease, transform 240ms ease; }
+.elevate { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(11,45,120,0.06); }
+
+.lead { color: var(--brand-muted); font-size: 1.05rem; }
+
+::-webkit-scrollbar {
+  width: 8px;
+  background: var(--accent);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--brand-light);
+  border-radius: 8px;
 }

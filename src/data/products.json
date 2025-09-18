@@ -1,0 +1,27 @@
+{
+  "Frames": {
+    "Ray-Ban": [
+      { "name": "Ray-Ban Classic", "desc": "Stylish unisex frame", "price": 2499 },
+      { "name": "Ray-Ban Aviator", "desc": "Iconic aviator style", "price": 2999 }
+    ],
+    "Fastrack": [
+      { "name": "Fastrack Youth", "desc": "Trendy youth frame", "price": 1199 }
+    ]
+  },
+  "Sunglasses": {
+    "Fastrack": [
+      { "name": "Fastrack UV", "desc": "UV-protected shades", "price": 1799 }
+    ],
+    "Ray-Ban": [
+      { "name": "Ray-Ban Wayfarer", "desc": "Classic wayfarer sunglasses", "price": 3499 }
+    ]
+  },
+  "Lenses": {
+    "Crizal": [
+      { "name": "Crizal Anti-Glare", "desc": "Anti-glare, scratch resistant", "price": 1299 }
+    ],
+    "Essilor": [
+      { "name": "Essilor Blue Cut", "desc": "Blue light protection", "price": 1599 }
+    ]
+  }
+}
